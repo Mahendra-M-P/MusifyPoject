@@ -1,0 +1,445 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\controllers\\songscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:controllers\\songscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\controllers\\playlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:controllers\\playlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\controllers\\likescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:controllers\\likescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\controllers\\artistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:controllers\\artistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\services\\cloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:services\\cloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\dtos\\songuploadwithfilesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:dtos\\songuploadwithfilesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\models\\cloudinarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:models\\cloudinarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\dtos\\createplaylistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:dtos\\createplaylistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\dtos\\createartistprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:dtos\\createartistprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\models\\artidt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:models\\artidt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\dtos\\songupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:dtos\\songupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\dtos\\songuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:dtos\\songuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\models\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:models\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\helpers\\jwttokenhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:helpers\\jwttokenhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\services\\musifydbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:services\\musifydbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|c:\\users\\harshitha m p\\source\\repos\\musifybackend\\musifybackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5FF6D8F7-1B14-4A40-AA2B-3EB77A989261}|MusifyBackend.csproj|solutionrelative:musifybackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArtistController.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\ArtistController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ArtistController.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\ArtistController.cs",
+              "RelativeToolTip": "Controllers\\ArtistController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAUwJAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:28:36.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SongsController.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\SongsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SongsController.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\SongsController.cs",
+              "RelativeToolTip": "Controllers\\SongsController.cs",
+              "ViewState": "AgIAAP0AAAAAAAAAAAAIwBoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:17:39.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LikesController.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\LikesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LikesController.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\LikesController.cs",
+              "RelativeToolTip": "Controllers\\LikesController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAA0wGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:10:54.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlaylistController.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\PlaylistController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PlaylistController.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\PlaylistController.cs*",
+              "RelativeToolTip": "Controllers\\PlaylistController.cs*",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAQwLQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T18:20:09.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\UserController.cs*",
+              "RelativeToolTip": "Controllers\\UserController.cs*",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:51:56.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:31:38.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\AuthResponseDto.cs",
+              "RelativeToolTip": "DTOs\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:46:00.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CloudinaryService.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Services\\CloudinaryService.cs",
+              "RelativeDocumentMoniker": "Services\\CloudinaryService.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Services\\CloudinaryService.cs",
+              "RelativeToolTip": "Services\\CloudinaryService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAkwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T20:12:56.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CloudinarySettings.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Models\\CloudinarySettings.cs",
+              "RelativeDocumentMoniker": "Models\\CloudinarySettings.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Models\\CloudinarySettings.cs",
+              "RelativeToolTip": "Models\\CloudinarySettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T20:11:27.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:32:28.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T21:24:50.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SongUploadWithFilesDto.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\SongUploadWithFilesDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\SongUploadWithFilesDto.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\SongUploadWithFilesDto.cs",
+              "RelativeToolTip": "DTOs\\SongUploadWithFilesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T20:15:13.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAkwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T19:02:19.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:18:09.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreatePlaylistDto.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\CreatePlaylistDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreatePlaylistDto.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\CreatePlaylistDto.cs",
+              "RelativeToolTip": "DTOs\\CreatePlaylistDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T18:57:26.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateArtistProfileDto.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\CreateArtistProfileDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreateArtistProfileDto.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\CreateArtistProfileDto.cs",
+              "RelativeToolTip": "DTOs\\CreateArtistProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:27:31.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Artidt.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Models\\Artidt.cs",
+              "RelativeDocumentMoniker": "Models\\Artidt.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Models\\Artidt.cs",
+              "RelativeToolTip": "Models\\Artidt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:26:30.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SongUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\SongUpdateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\SongUpdateDto.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\SongUpdateDto.cs",
+              "RelativeToolTip": "DTOs\\SongUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:16:41.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SongUploadDto.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\SongUploadDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\SongUploadDto.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\SongUploadDto.cs",
+              "RelativeToolTip": "DTOs\\SongUploadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:15:48.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Song.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Models\\Song.cs",
+              "RelativeDocumentMoniker": "Models\\Song.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Models\\Song.cs",
+              "RelativeToolTip": "Models\\Song.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:14:53.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JwtTokenHelper.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Helpers\\JwtTokenHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\JwtTokenHelper.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Helpers\\JwtTokenHelper.cs",
+              "RelativeToolTip": "Helpers\\JwtTokenHelper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA+wCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:44:55.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:30:52.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:29:55.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MusifyDbService.cs",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Services\\MusifyDbService.cs",
+              "RelativeDocumentMoniker": "Services\\MusifyDbService.cs",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\Services\\MusifyDbService.cs",
+              "RelativeToolTip": "Services\\MusifyDbService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:28:27.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MusifyBackend.csproj",
+              "DocumentMoniker": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\MusifyBackend.csproj",
+              "RelativeDocumentMoniker": "MusifyBackend.csproj",
+              "ToolTip": "C:\\Users\\HARSHITHA M P\\source\\repos\\MusifyBackend\\MusifyBackend.csproj",
+              "RelativeToolTip": "MusifyBackend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-02T21:20:06.027Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
