@@ -29,23 +29,12 @@ const Payment = () => {
   const [isPaying, setIsPaying] = useState(false);
   const [paymentSuccess, setPaymentSuccess] = useState(false);
   const [showConfetti, setShowConfetti] = useState(false);
-
-  const today = new Date();
+  const [paymentDetails, setPaymentDetails] = useState(null);
 
   const getPlanDays = () => {
     if (selectedPlan.name === "Weekly") return 7;
     if (selectedPlan.name === "Monthly") return 30;
     return 365;
-  };
-
-  const getExpiryDateObject = () => {
-    const expiry = new Date();
-    expiry.setDate(expiry.getDate() + getPlanDays());
-    return expiry;
-  };
-
-  const getExpiryDateText = () => {
-    return getExpiryDateObject().toLocaleDateString("en-IN");
   };
 
   const transactionId = `MUSIFY-${Date.now()}`;
@@ -95,23 +84,20 @@ const Payment = () => {
     try {
       setIsPaying(true);
 
-      await new Promise((resolve) => setTimeout(resolve, 2000));
-      await songService.activatePremium(getPlanDays());
+      await new Promise((resolve) => setTimeout(resolve, 1500));
+      const result = await songService.activatePremium(getPlanDays());
 
-      const expiryDate = getExpiryDateObject();
+      const expiryText = result?.premiumExpiry
+        ? new Date(result.premiumExpiry).toLocaleDateString("en-IN")
+        : "Not available";
 
-      localStorage.setItem(
-        "musify_premium",
-        JSON.stringify({
-          isPremium: true,
-          plan: selectedPlan.name,
-          price: selectedPlan.price,
-          duration: selectedPlan.duration,
-          startDate: today.toISOString(),
-          expiry: expiryDate.toISOString(),
-          transactionId,
-        })
-      );
+      setPaymentDetails({
+        plan: selectedPlan.name,
+        price: selectedPlan.price,
+        duration: selectedPlan.duration,
+        expiryText,
+        transactionId,
+      });
 
       setPaymentSuccess(true);
       setShowConfetti(true);
@@ -138,7 +124,7 @@ const Payment = () => {
 
     const redirectTimer = setTimeout(() => {
       navigate("/user/profile");
-    }, 5000);
+    }, 3500);
 
     return () => {
       clearTimeout(confettiTimer);
@@ -233,19 +219,19 @@ const Payment = () => {
 
                 <div className="space-y-2 text-sm text-gray-300 bg-white/5 rounded-xl p-4">
                   <p>
-                    <span className="text-gray-400">Plan:</span> {selectedPlan.name}
+                    <span className="text-gray-400">Plan:</span> {paymentDetails?.plan}
                   </p>
                   <p>
-                    <span className="text-gray-400">Start Date:</span>{" "}
-                    {today.toLocaleDateString("en-IN")}
+                    <span className="text-gray-400">Price:</span> {paymentDetails?.price}
                   </p>
                   <p>
-                    <span className="text-gray-400">Expiry Date:</span>{" "}
-                    {getExpiryDateText()}
+                    <span className="text-gray-400">Duration:</span> {paymentDetails?.duration}
                   </p>
                   <p>
-                    <span className="text-gray-400">Transaction ID:</span>{" "}
-                    {transactionId}
+                    <span className="text-gray-400">Expiry Date:</span> {paymentDetails?.expiryText}
+                  </p>
+                  <p>
+                    <span className="text-gray-400">Transaction ID:</span> {paymentDetails?.transactionId}
                   </p>
                 </div>
 

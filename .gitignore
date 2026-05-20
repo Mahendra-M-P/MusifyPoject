@@ -11,6 +11,9 @@ build/
 dist/
 out/
 .next/
+bin/
+obj/
+.vs/
 
 # Misc
 .DS_Store

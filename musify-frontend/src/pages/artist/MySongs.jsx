@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import songService from "../../services/songService";
 
 const getStatusClasses = (status) => {
@@ -25,7 +26,18 @@ const safeMessage = (value) => {
   }
 };
 
+const getNormalizedStatus = (status) => {
+  const value = String(status || "").toLowerCase();
+
+  if (value.includes("approve")) return "approved";
+  if (value.includes("reject")) return "rejected";
+  return "pending";
+};
+
 const MySongs = () => {
+  const [searchParams, setSearchParams] = useSearchParams();
+  const selectedStatus = (searchParams.get("status") || "all").toLowerCase();
+
   const [songs, setSongs] = useState([]);
   const [loading, setLoading] = useState(true);
   const [message, setMessage] = useState("");
@@ -55,6 +67,32 @@ const MySongs = () => {
     }
   };
 
+  const filteredSongs = useMemo(() => {
+    if (selectedStatus === "all") return songs;
+    return songs.filter(
+      (song) => getNormalizedStatus(song.status) === selectedStatus
+    );
+  }, [songs, selectedStatus]);
+
+  const counts = useMemo(() => {
+    return {
+      all: songs.length,
+      approved: songs.filter(
+        (song) => getNormalizedStatus(song.status) === "approved"
+      ).length,
+      pending: songs.filter(
+        (song) => getNormalizedStatus(song.status) === "pending"
+      ).length,
+      rejected: songs.filter(
+        (song) => getNormalizedStatus(song.status) === "rejected"
+      ).length,
+    };
+  }, [songs]);
+
+  const changeFilter = (value) => {
+    setSearchParams(value === "all" ? {} : { status: value });
+  };
+
   return (
     <div className="min-h-screen bg-[#0b0f1a] text-white p-6">
       <div className="max-w-6xl mx-auto">
@@ -74,6 +112,52 @@ const MySongs = () => {
           </button>
         </div>
 
+        <div className="mb-6 flex flex-wrap gap-3">
+          <button
+            onClick={() => changeFilter("all")}
+            className={`px-4 py-2 rounded-xl border transition ${
+              selectedStatus === "all"
+                ? "bg-white text-black border-white"
+                : "bg-white/5 border-white/10 text-white hover:bg-white/10"
+            }`}
+          >
+            All ({counts.all})
+          </button>
+
+          <button
+            onClick={() => changeFilter("approved")}
+            className={`px-4 py-2 rounded-xl border transition ${
+              selectedStatus === "approved"
+                ? "bg-green-400 text-black border-green-400"
+                : "bg-green-500/10 border-green-400/20 text-green-300 hover:bg-green-500/20"
+            }`}
+          >
+            Approved ({counts.approved})
+          </button>
+
+          <button
+            onClick={() => changeFilter("pending")}
+            className={`px-4 py-2 rounded-xl border transition ${
+              selectedStatus === "pending"
+                ? "bg-yellow-400 text-black border-yellow-400"
+                : "bg-yellow-500/10 border-yellow-400/20 text-yellow-300 hover:bg-yellow-500/20"
+            }`}
+          >
+            Pending ({counts.pending})
+          </button>
+
+          <button
+            onClick={() => changeFilter("rejected")}
+            className={`px-4 py-2 rounded-xl border transition ${
+              selectedStatus === "rejected"
+                ? "bg-red-400 text-black border-red-400"
+                : "bg-red-500/10 border-red-400/20 text-red-300 hover:bg-red-500/20"
+            }`}
+          >
+            Rejected ({counts.rejected})
+          </button>
+        </div>
+
         {message && (
           <div className="mb-6 rounded-2xl bg-white/5 border border-white/10 px-4 py-3 text-sm text-gray-300">
             {message}
@@ -84,16 +168,16 @@ const MySongs = () => {
           <div className="bg-[#121826] border border-white/5 rounded-3xl p-10 text-center text-gray-400">
             Loading your songs...
           </div>
-        ) : songs.length === 0 ? (
+        ) : filteredSongs.length === 0 ? (
           <div className="bg-[#121826] border border-white/5 rounded-3xl p-10 text-center">
             <h2 className="text-2xl font-semibold mb-2">No songs found</h2>
             <p className="text-gray-400">
-              Upload songs first, or send the Swagger screenshot for the ArtistContent GET endpoint.
+              There are no songs in this filter yet.
             </p>
           </div>
         ) : (
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            {songs.map((song) => (
+            {filteredSongs.map((song) => (
               <div
                 key={song.id}
                 className="bg-[#121826] border border-white/5 rounded-3xl p-5"

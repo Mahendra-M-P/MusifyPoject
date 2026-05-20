@@ -53,8 +53,9 @@ const normalizeSong = (s) => ({
     s.durationSeconds || s.duration_seconds || s.duration || 0,
   description: s.description || "",
   languageId: s.languageId || s.language_id || null,
+  languageName: s.languageName || s.language_name || "",
   downloadedAt: s.downloadedAt || s.downloaded_at || null,
-  liked: s.liked ?? s.isLiked ?? true,
+  liked: s.liked ?? s.isLiked ?? false,
   likedAt: s.likedAt || s.liked_at || null,
 });
 
@@ -141,6 +142,11 @@ const activatePremium = async (planDays) => {
   return res.data;
 };
 
+const getMyProfile = async () => {
+  const res = await api.get("/User/profile");
+  return res.data;
+};
+
 const downloadSong = async (songId) => {
   const res = await api.post(`/Songs/${songId}/download`);
   return res.data;
@@ -161,7 +167,7 @@ const unlikeSong = async (songId) => {
   return res.data;
 };
 
-const getLikedSongs = async () => {
+const getLikedSongs = async (songId) => {
   const res = await api.get("/Likes/my-liked");
   return getArray(res).map(normalizeSong);
 };
@@ -201,49 +207,31 @@ const getPlaylistSongs = async (playlistId) => {
   return getArray(res).map(normalizeSong);
 };
 
+const getLanguages = async () => {
+  const res = await api.get("/Languages");
+  return getArray(res).map(normalizeLanguage);
+};
+
+const createLanguage = async (name) => {
+  const res = await api.post("/Languages", { name });
+  return res.data;
+};
+
+const getCategories = async () => {
+  const res = await api.get("/Categories");
+  return getArray(res).map(normalizeCategory);
+};
+
+const createCategory = async (name) => {
+  const res = await api.post("/Categories", { name });
+  return res.data;
+};
+
 const getMeta = async () => {
-  const languageRoutes = [
-    "/languages",
-    "/Languages",
-    "/meta/languages",
-    "/meta/get-languages",
-  ];
-
-  const categoryRoutes = [
-    "/categories",
-    "/Categories",
-    "/meta/categories",
-    "/meta/get-categories",
-  ];
-
-  let languages = [];
-  let categories = [];
-
-  for (const route of languageRoutes) {
-    try {
-      const res = await api.get(route);
-      const items = getArray(res);
-      if (items.length > 0) {
-        languages = items.map(normalizeLanguage);
-        break;
-      }
-    } catch {
-      // try next
-    }
-  }
-
-  for (const route of categoryRoutes) {
-    try {
-      const res = await api.get(route);
-      const items = getArray(res);
-      if (items.length > 0) {
-        categories = items.map(normalizeCategory);
-        break;
-      }
-    } catch {
-      // try next
-    }
-  }
+  const [languages, categories] = await Promise.all([
+    getLanguages().catch(() => []),
+    getCategories().catch(() => []),
+  ]);
 
   return {
     languages,
@@ -260,6 +248,7 @@ export default {
   uploadSong,
   getMySongs,
   activatePremium,
+  getMyProfile,
   downloadSong,
   getMyDownloads,
   likeSong,
@@ -271,5 +260,9 @@ export default {
   removeSongFromPlaylist,
   deletePlaylist,
   getPlaylistSongs,
+  getLanguages,
+  createLanguage,
+  getCategories,
+  createCategory,
   getMeta,
 };

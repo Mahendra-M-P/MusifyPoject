@@ -3,8 +3,6 @@ import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 
 const Login = () => {
-
-  
   const navigate = useNavigate();
   const { login, loading } = useAuth();
 
@@ -26,29 +24,33 @@ const Login = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log("sending login data :",formData);
     setError("");
 
-    const result = await login(formData);
+    const payload = {
+      email: formData.email.trim(),
+      password: formData.password,
+    };
+
+    const result = await login(payload);
 
     if (!result.success) {
       setError(result.message);
       return;
     }
 
-    const loggedInUser = result.user;
+    const loggedInUser = result.user || {};
     const role =
-      loggedInUser?.role ||
-      loggedInUser?.userType ||
-      loggedInUser?.user_type ||
+      loggedInUser.role ||
+      loggedInUser.userType ||
+      loggedInUser.user_type ||
       "User";
 
     if (role === "Admin") {
-      navigate("/admin/dashboard");
+      navigate("/admin/dashboard", { replace: true });
     } else if (role === "Artist") {
-      navigate("/artist/dashboard");
+      navigate("/artist/dashboard", { replace: true });
     } else {
-      navigate("/user/home");
+      navigate("/user/home", { replace: true });
     }
   };
 
@@ -71,11 +73,12 @@ const Login = () => {
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <input
-            type="text"
+            type="email"
             name="email"
             placeholder="Email"
-            value={formData.emailOrUsername}
+            value={formData.email}
             onChange={handleChange}
+            autoComplete="email"
             className="w-full px-4 py-3 rounded-xl bg-white/10 text-white placeholder-gray-400 border border-white/10 outline-none focus:border-blue-400"
           />
 
@@ -85,6 +88,7 @@ const Login = () => {
             placeholder="Password"
             value={formData.password}
             onChange={handleChange}
+            autoComplete="current-password"
             className="w-full px-4 py-3 rounded-xl bg-white/10 text-white placeholder-gray-400 border border-white/10 outline-none focus:border-blue-400"
           />
 

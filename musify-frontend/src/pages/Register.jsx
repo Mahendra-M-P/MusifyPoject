@@ -31,11 +31,11 @@ const Register = () => {
     setSuccess("");
 
     const payload = {
-      userName: formData.userName,
-      email: formData.email,
-      password: formData.password,
-      role: formData.role,
-    };
+  userName: formData.userName,
+  email: formData.email,
+  password: formData.password,
+  userType: formData.role, // ✅ FIX
+};
 
     const result = await register(payload);
 

@@ -1,12 +1,31 @@
-import { createContext, useContext, useEffect, useState } from "react";
+import { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { loginUser, registerUser } from "../services/authService";
 
 const AuthContext = createContext();
 
+const normalizeUser = (raw) => {
+  if (!raw) return null;
+
+  return {
+    id: raw.userId || raw.user_id || raw.id || 0,
+    name: raw.userName || raw.user_name || raw.name || "",
+    userName: raw.userName || raw.user_name || raw.name || "",
+    email: raw.email || "",
+    image: raw.image || null,
+    isPremium: raw.isPremium ?? raw.is_premium ?? false,
+    role: raw.userType || raw.user_type || raw.role || "User",
+    userType: raw.userType || raw.user_type || raw.role || "User",
+  };
+};
+
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(() => {
-    const savedUser = localStorage.getItem("musify_user");
-    return savedUser ? JSON.parse(savedUser) : null;
+    try {
+      const savedUser = localStorage.getItem("musify_user");
+      return savedUser ? JSON.parse(savedUser) : null;
+    } catch {
+      return null;
+    }
   });
 
   const [token, setToken] = useState(() => {
@@ -33,25 +52,35 @@ export const AuthProvider = ({ children }) => {
 
   const login = async (formData) => {
     setLoading(true);
+
     try {
       const result = await loginUser(formData);
 
-      const userData = result.data || result.user || result;
-      const userToken = result.data?.token || result.token;
+      const normalizedUser = normalizeUser(result);
+      const userToken = result?.token || null;
 
-      setUser(userData);
+      if (!normalizedUser || !userToken) {
+        return {
+          success: false,
+          message: "Invalid login response from server.",
+        };
+      }
+
+      setUser(normalizedUser);
       setToken(userToken);
 
       return {
         success: true,
-        user: userData,
+        user: normalizedUser,
       };
     } catch (error) {
       return {
         success: false,
         message:
-          error.response?.data?.message ||
-          error.response?.data?.Message ||
+          error?.response?.data?.message ||
+          error?.response?.data?.Message ||
+          (typeof error?.response?.data === "string" ? error.response.data : "") ||
+          error?.message ||
           "Login failed",
       };
     } finally {
@@ -61,6 +90,7 @@ export const AuthProvider = ({ children }) => {
 
   const register = async (formData) => {
     setLoading(true);
+
     try {
       const result = await registerUser(formData);
 
@@ -72,8 +102,10 @@ export const AuthProvider = ({ children }) => {
       return {
         success: false,
         message:
-          error.response?.data?.message ||
-          error.response?.data?.Message ||
+          error?.response?.data?.message ||
+          error?.response?.data?.Message ||
+          (typeof error?.response?.data === "string" ? error.response.data : "") ||
+          error?.message ||
           "Registration failed",
       };
     } finally {
@@ -89,21 +121,20 @@ export const AuthProvider = ({ children }) => {
     localStorage.removeItem("musify_premium");
   };
 
-  return (
-    <AuthContext.Provider
-      value={{
-        user,
-        token,
-        loading,
-        login,
-        register,
-        logout,
-        isAuthenticated: !!token,
-      }}
-    >
-      {children}
-    </AuthContext.Provider>
+  const value = useMemo(
+    () => ({
+      user,
+      token,
+      loading,
+      login,
+      register,
+      logout,
+      isAuthenticated: !!token,
+    }),
+    [user, token, loading]
   );
+
+  return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 };
 
 export const useAuth = () => useContext(AuthContext);
