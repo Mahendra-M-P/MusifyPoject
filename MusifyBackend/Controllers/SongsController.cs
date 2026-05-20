@@ -1,4 +1,4 @@
-﻿using System.Security.Claims;
+using System.Security.Claims;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
@@ -119,6 +119,29 @@ public class SongsController : ControllerBase
                 "sp_User_GetProfile",
                 new { user_id = userId });
 
+            if (artist == null)
+                return BadRequest("User profile not found.");
+
+            if (artist.artist_id == null)
+            {
+                var stageName = (string?)artist.user_name ?? User.Identity?.Name ?? "Artist";
+                var userImage = (string?)artist.image;
+
+                await _db.ExecuteAsync(
+                    "sp_Artist_CreateProfile",
+                    new
+                    {
+                        user_id = userId,
+                        stage_name = stageName,
+                        bio = "Artist profile auto-created.",
+                        image = userImage
+                    });
+
+                artist = await _db.QueryFirstOrDefaultAsync<dynamic>(
+                    "sp_User_GetProfile",
+                    new { user_id = userId });
+            }
+
             if (artist == null || artist.artist_id == null)
                 return BadRequest("Artist profile not found.");
 
@@ -134,6 +157,20 @@ public class SongsController : ControllerBase
                     duration_seconds = dto.DurationSeconds,
                     language_id = dto.LanguageId
                 });
+
+            if (song != null && dto.CategoryIds != null && dto.CategoryIds.Any())
+            {
+                foreach (var categoryId in dto.CategoryIds)
+                {
+                    await _db.ExecuteAsync(
+                        "sp_Song_AddCategory",
+                        new
+                        {
+                            song_id = song.song_id,
+                            category_id = categoryId
+                        });
+                }
+            }
 
             return Ok(song);
         }
@@ -168,6 +205,29 @@ public class SongsController : ControllerBase
                 "sp_User_GetProfile",
                 new { user_id = userId });
 
+            if (artist == null)
+                return BadRequest("User profile not found.");
+
+            if (artist.artist_id == null)
+            {
+                var stageName = (string?)artist.user_name ?? User.Identity?.Name ?? "Artist";
+                var userImage = (string?)artist.image;
+
+                await _db.ExecuteAsync(
+                    "sp_Artist_CreateProfile",
+                    new
+                    {
+                        user_id = userId,
+                        stage_name = stageName,
+                        bio = "Artist profile auto-created.",
+                        image = userImage
+                    });
+
+                artist = await _db.QueryFirstOrDefaultAsync<dynamic>(
+                    "sp_User_GetProfile",
+                    new { user_id = userId });
+            }
+
             if (artist == null || artist.artist_id == null)
                 return BadRequest("Artist profile not found.");
 
@@ -189,6 +249,20 @@ public class SongsController : ControllerBase
                     duration_seconds = dto.DurationSeconds,
                     language_id = dto.LanguageId
                 });
+
+            if (song != null && dto.CategoryIds != null && dto.CategoryIds.Any())
+            {
+                foreach (var categoryId in dto.CategoryIds)
+                {
+                    await _db.ExecuteAsync(
+                        "sp_Song_AddCategory",
+                        new
+                        {
+                            song_id = song.song_id,
+                            category_id = categoryId
+                        });
+                }
+            }
 
             return Ok(song);
         }

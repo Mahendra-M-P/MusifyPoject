@@ -1,4 +1,4 @@
-﻿using System.Security.Claims;
+using System.Security.Claims;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
@@ -70,6 +70,29 @@ public class ArtistController : ControllerBase
                 "sp_User_GetProfile",
                 new { user_id = userId.Value });
 
+            if (profile == null)
+                return BadRequest("User profile not found.");
+
+            if (profile.artist_id == null)
+            {
+                var stageName = (string?)profile.user_name ?? User.Identity?.Name ?? "Artist";
+                var userImage = (string?)profile.image;
+
+                await _db.ExecuteAsync(
+                    "sp_Artist_CreateProfile",
+                    new
+                    {
+                        user_id = userId.Value,
+                        stage_name = stageName,
+                        bio = "Artist profile auto-created.",
+                        image = userImage
+                    });
+
+                profile = await _db.QueryFirstOrDefaultAsync<dynamic>(
+                    "sp_User_GetProfile",
+                    new { user_id = userId.Value });
+            }
+
             if (profile == null || profile.artist_id == null)
                 return BadRequest("Artist profile not found.");
 
@@ -123,6 +146,29 @@ public class ArtistController : ControllerBase
             var profile = await _db.QueryFirstOrDefaultAsync<dynamic>(
                 "sp_User_GetProfile",
                 new { user_id = userId.Value });
+
+            if (profile == null)
+                return BadRequest("User profile not found.");
+
+            if (profile.artist_id == null)
+            {
+                var stageName = (string?)profile.user_name ?? User.Identity?.Name ?? "Artist";
+                var userImage = (string?)profile.image;
+
+                await _db.ExecuteAsync(
+                    "sp_Artist_CreateProfile",
+                    new
+                    {
+                        user_id = userId.Value,
+                        stage_name = stageName,
+                        bio = "Artist profile auto-created.",
+                        image = userImage
+                    });
+
+                profile = await _db.QueryFirstOrDefaultAsync<dynamic>(
+                    "sp_User_GetProfile",
+                    new { user_id = userId.Value });
+            }
 
             if (profile == null || profile.artist_id == null)
                 return BadRequest("Artist profile not found.");

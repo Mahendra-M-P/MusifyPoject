@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Http;
 
 public class SongUploadWithFilesDto
 {
@@ -8,4 +8,5 @@ public class SongUploadWithFilesDto
     public IFormFile AudioFile { get; set; } = default!;
     public int DurationSeconds { get; set; }
     public int LanguageId { get; set; }
+    public List<int>? CategoryIds { get; set; }
 }
